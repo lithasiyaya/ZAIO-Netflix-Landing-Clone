@@ -1,0 +1,64 @@
+.Trending-section {
+  max-width: 1400px;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+
+.Trending-section h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: white;
+  
+}
+.card-section {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+}
+.card-section li {
+  position: relative;
+  height: 320px;
+  border-radius: 15px;
+  overflow: hidden;
+
+  display: flex;
+
+  color: white;
+  font-size: 30px;
+  font-weight: 800;
+
+  background-size: cover;
+  background-position: center;
+
+
+}
+
+.card-section li:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+.card1 {
+  background-image: url("assets/trending_card_1.webp");
+}
+
+.card2 {
+  background-image: url("assets/trending_card_2.webp");
+}
+
+.card3 {
+  background-image: url("assets/trending_card_3.webp");
+}
+
+.card4 {
+  background-image: url("assets/trending_card_4.webp");
+}
+
+.card5 {
+  background-image: url("assets/trending_card_5.webp");
+}
+
+
